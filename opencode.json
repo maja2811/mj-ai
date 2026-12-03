@@ -98,5 +98,7 @@
     { "action": "shell", "resource": "git -C * push *", "effect": "ask" },
     { "action": "external_directory", "resource": "~/.local/share/opencode/.review-pr-tmp/*", "effect": "allow" }
   ],
-  "plugins": []
+  "plugins": [
+    "github:milimat0810/opencode-finder#v0.2.4"
+  ]
 }
