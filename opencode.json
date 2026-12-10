@@ -99,6 +99,7 @@
     { "action": "external_directory", "resource": "~/.local/share/opencode/.review-pr-tmp/*", "effect": "allow" }
   ],
   "plugins": [
-    "github:milimat0810/opencode-finder#v0.2.4"
+    "github:milimat0810/opencode-finder#v0.2.4",
+    "github:DanskeStatsbaner/opencode-ai-gateway"
   ]
 }
